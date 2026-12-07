@@ -1,4 +1,11 @@
-# Knights Adventure 
+# Knights Adventure
+
+![Python 3.14](https://img.shields.io/badge/Python%203.14-3776AB?style=flat&logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-239120?style=flat&logo=python&logoColor=white)
+![2D RPG](https://img.shields.io/badge/2D%20RPG-8A2BE2?style=flat)
+![Multiplayer](https://img.shields.io/badge/Multiplayer-0078D6?style=flat)
+![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-0078D6?style=flat&logo=windows&logoColor=white)
+![Active Development](https://img.shields.io/badge/Active%20Development-orange?style=flat)
 
 **Knights Adventure** is a 2D RPG with an AAA-inspired approach to architecture and system design, developed using **Python 3.14** and **Pygame**.  
 The project is focused on the Windows platform and is designed as a scalable game featuring multiplayer support, procedural world generation, and complex RPG mechanics.
@@ -50,12 +57,19 @@ This project is developed as an **engineering-focused pet project / portfolio pr
 - Windows 10 / 11
 
 ### Installation
-1. Download and install `tfsetup.exe`
-2. Launch `Knights_Adventure.exe`
+1. Download and install `tfsetup.exe` from the **Releases** section.
+2. Launch `Knights_Adventure.exe`.
 
 ---
 
 ## Technology Stack
+
+![Python 3.14](https://img.shields.io/badge/Python%203.14-3776AB?style=flat&logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-239120?style=flat&logo=python&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat&logo=pycharm&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 - **Language:** Python 3.14  
 - **Game Framework:** Pygame  
@@ -77,58 +91,56 @@ At the current stage of development, the project uses **temporary placeholder as
 ### The Dark Queen of Mortholme
 - Castle background artwork
 
-⚠️ All assets are used **strictly for non-commercial purposes**  
-and will be **fully replaced with original assets** in future versions.
-
-All rights belong to their respective owners.
+> ⚠️ All third-party assets are used **strictly for non-commercial purposes** and will be **fully replaced with original assets** in future commercial versions. All rights belong to their respective owners.
 
 ---
 
 ## Roadmap
 
 ### Planned Improvements
-- Optimization of procedural world generation
-- Multiplayer improvements and stabilization
-- Replacement of temporary placeholder assets
-- Performance optimization
-- Story and narrative expansion
+- [ ] Performance optimization
+- [ ] Optimization of procedural world generation
+- [ ] Multiplayer improvements and stabilization
+- [ ] Replacement of temporary placeholder assets
+- [ ] Story and narrative expansion
 
 ---
 
 ## Project Status
 
-Active development  
+![Active Development](https://img.shields.io/badge/Active%20Development-orange?style=flat)
+
 The project is currently under active development and refactoring.
 
 ---
-
 
 ## Support my projects
 
 If you want to support the development, here are my crypto addresses:
 
-### 🌐 EVM (ETH / USDT / BNB / MATIC)
-0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF
+![EVM](https://img.shields.io/badge/EVM%20(ETH%20%7C%20USDT%20%7C%20BNB%20%7C%20MATIC)-627EEA?style=flat&logo=ethereum&logoColor=white)  
+`0x7a6D3A943fb0b83aeF9adfA01899a175daecbBBF`
 
-### ⚡️ Solana
-3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq
+![Solana](https://img.shields.io/badge/Solana%20(SOL)-9945FF?style=flat&logo=solana&logoColor=white)  
+`3CAUvQYbE4kKQvaVErHvxBMPCxvvRYsYt4FpvdUZsYTq`
 
-### 🔵 TON
-UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ
+![TON](https://img.shields.io/badge/TON-0098EA?style=flat&logo=ton&logoColor=white)  
+`UQDogqc3a9oA5nD5PUSBtkTqkOVMgHwLx5zGIYFQosZ68SBQ`
 
-### 🔺 TRON (TRC20)
-TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ
+![TRON](https://img.shields.io/badge/TRON%20(TRC20)-EF0027?style=flat&logo=tron&logoColor=white)  
+`TM8YHpAs9HUFF6MAPvukdUxqax233nRBQZ`
 
-### ⭐️ Stellar (XLM)
-GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ
+![Stellar](https://img.shields.io/badge/Stellar%20(XLM)-000000?style=flat&logo=stellar&logoColor=white)  
+`GAQJG6576Q6OR3HPB6JDFN4K7VF4QH5YBLM6MXKZEEWKLNO6LJ72BQAZ`
 
-### ₿ Bitcoin
-bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq
+![Bitcoin](https://img.shields.io/badge/Bitcoin%20(BTC)-F7931A?style=flat&logo=bitcoin&logoColor=white)  
+`bc1qvu9vu6s9snfs5n7cytf2hqhkasg9qamwcyumpq`
 
 ---
 
 ## Developer
 
-**teri-farti - tf_game**  
-Webite: https://teri-farti.github.io/tf_game_page/
-GitHub: https://github.com/teri-farti
+**teri-farti — tf_game**
+
+[![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti)
