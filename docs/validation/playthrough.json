@@ -1,0 +1,79 @@
+[
+  {
+    "seed": 12345,
+    "class": "Mickeye",
+    "difficulty": "Easy",
+    "frames": 9078,
+    "minimum_hp": 15.4,
+    "remaining_hp": 21.6,
+    "milestones": [
+      {
+        "stage": 0,
+        "frame": 0,
+        "hp": 150
+      },
+      {
+        "stage": 1,
+        "frame": 226,
+        "hp": 150
+      },
+      {
+        "stage": 3,
+        "frame": 1765,
+        "hp": 150
+      },
+      {
+        "stage": 4,
+        "frame": 3326,
+        "hp": 150
+      },
+      {
+        "stage": 5,
+        "frame": 9028,
+        "hp": 17.4
+      }
+    ],
+    "ending": "destroy"
+  },
+  {
+    "seed": 42,
+    "class": "Mickeye",
+    "difficulty": "Easy",
+    "frames": 9449,
+    "minimum_hp": 15.4,
+    "remaining_hp": 20.0,
+    "milestones": [
+      {
+        "stage": 0,
+        "frame": 0,
+        "hp": 150
+      },
+      {
+        "stage": 1,
+        "frame": 226,
+        "hp": 150
+      },
+      {
+        "stage": 2,
+        "frame": 1761,
+        "hp": 150
+      },
+      {
+        "stage": 3,
+        "frame": 2370,
+        "hp": 150
+      },
+      {
+        "stage": 4,
+        "frame": 3856,
+        "hp": 150
+      },
+      {
+        "stage": 5,
+        "frame": 9399,
+        "hp": 15.8
+      }
+    ],
+    "ending": "guard"
+  }
+]
