@@ -6,9 +6,16 @@
 ![Multiplayer](https://img.shields.io/badge/Multiplayer-0078D6?style=flat)
 ![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-0078D6?style=flat&logo=windows&logoColor=white)
 ![Completed](https://img.shields.io/badge/Completed-brightgreen?style=flat)
+![v1.1.0](https://img.shields.io/badge/v1.1.0-brightgreen?style=flat)
 
 **Knights Adventure** is a 2D RPG with an AAA-inspired approach to architecture and system design, developed using **Python 3.14** and **Pygame**.
 The project is focused on the Windows platform and is designed as a scalable game featuring multiplayer support, procedural world generation, and complex RPG mechanics.
+
+## Screenshots
+
+| Dagor in the village | Inventory and quick slots |
+| :---: | :---: |
+| [![Dagor in the village](docs/screenshots/village.png)](docs/screenshots/village.png) | [![Inventory and quick slots](docs/screenshots/inventory.png)](docs/screenshots/inventory.png) |
 
 ---
 
